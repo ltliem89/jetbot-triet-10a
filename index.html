@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi" class="dark" style="background-color: #090d14; color-scheme: dark">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html, body { margin: 0; background-color: #090d14; }
+      .jetbot-splash {
+        min-height: 100vh; min-height: 100dvh;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 16px; background-color: #090d14; color: #e2e8f0;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; text-align: center;
+      }
+      .jetbot-splash__spinner {
+        width: 44px; height: 44px; border-radius: 50%;
+        border: 4px solid rgba(34, 211, 238, 0.2); border-top-color: #22d3ee;
+        animation: jetbot-splash-spin 0.9s linear infinite;
+      }
+      .jetbot-splash__title { font-size: 20px; font-weight: 700; letter-spacing: 0.08em; }
+      .jetbot-splash__text { font-size: 14px; color: #94a3b8; }
+      @keyframes jetbot-splash-spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .jetbot-splash__spinner { animation: none; }
+      }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JETBOT AI 3D EXPLORER</title>
+    <meta
+      name="description"
+      content="Phòng thí nghiệm 3D tương tác khám phá cấu tạo, tháo rời linh kiện, điều khiển, mô phỏng tự hành SLAM A* và lập trình robot NVIDIA JetBot AI."
+    />
+    <meta property="og:title" content="JETBOT AI 3D EXPLORER" />
+    <meta
+      property="og:description"
+      content="Khám phá mô hình 3D NVIDIA JetBot & RPLIDAR 360° trực quan với chế độ tháo rời, lái xe 3D, tự hành A* và lập trình Python."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#090d14] text-slate-100 antialiased overflow-hidden selection:bg-cyan-500/30 selection:text-cyan-200" style="background-color: #090d14">
+    <div id="root">
+      <div class="jetbot-splash" role="status" aria-label="Đang tải JETBOT AI LAB">
+        <div class="jetbot-splash__spinner" aria-hidden="true"></div>
+        <div class="jetbot-splash__title">JETBOT AI LAB</div>
+        <div class="jetbot-splash__text">Đang tải JETBOT AI LAB…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
